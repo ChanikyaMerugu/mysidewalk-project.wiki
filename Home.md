@@ -23,7 +23,7 @@ The output of the container is a "SMILEY".
 ### 2. Is your solution ready for use in a production environment? Why?
 
 ### Answer:
- Yes, the solution that I have provided should be ready for the production-ready (assuming it is placed ssl certificates putting over 443).
+ Yes, the solution that I have provided should be ready for use in production (assuming it is placed before ssl certificates communicating over 443).
 
 ### Things fixed:
     
