@@ -1,6 +1,6 @@
 # Welcome to the mysidewalk-project wiki!
 
-Please go through the provided solution here [Dockerfile](https://github.com/ChanikyaMerugu/mysidewalk-project/Dockerfile)
+Please go through the provided solution here [Dockerfile](https://github.com/ChanikyaMerugu/mysidewalk-project/blob/main/Dockerfile)
 
 ### 1. Run the container and verify that the app works. Briefly describe the process and the output.
 
@@ -32,8 +32,8 @@ The output of the container is a "SMILEY".
         1. Although Flask has a built-in web server, it's not suitable for production and needs to be put behind 
            a real webserver able to communicate with Flask through WSGi protocol.
         2. For this I used, gunicorn and created the Dockerfile accordingly.
-        3. Also added enabled the configuration to view logs at debug level and capture the output.
-        4. Adding a docker ignore file is one of the industry best practices
+        3. Also enabled the configuration to view logs at debug level and capture the output.
+        4. Adding a docker ignore file is considered industry best practices to remove the unnecessary files
         5. I used the python-alpine image while building the image which reduces the image size by 10X times
 
 
