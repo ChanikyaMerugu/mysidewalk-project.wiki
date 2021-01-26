@@ -5,7 +5,7 @@
 ### Answer for the above question:
 yes, I have created the Dockerfile and ran the container.
 Initially, the container runs only on the default port 5000. 
-The output of the container is a "SMILEY". 
+The output of the container is a "SMILEY". ![](https://github.com/ChanikyaMerugu/mysidewalk-project/blob/main/outputOfContainer.png)
 
        
 
