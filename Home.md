@@ -26,6 +26,13 @@ The output of the container is a "SMILEY".
  Yes, the solution that I have provided should be ready for the production-ready (assuming it is placed ssl certificates putting over 443).
 
 ### Things fixed:
+    
+        1. Although Flask has a built-in web server, it's not suitable for production and needs to be put behind a real webserver able to communicate with Flask through WSGi protocol.
+        2. for this I used, gunicorn and made the Dockerfile accordingly.
+        3. Also made the configuration enabled to view logs at debug level and capture the output.
+        4. adding a docker ignore file is one of the best practices
+        5. I used the python-alpine image while building the image which reduces the image size by 10X times
+
 
 
        
