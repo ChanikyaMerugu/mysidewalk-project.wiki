@@ -1,5 +1,7 @@
 # Welcome to the mysidewalk-project wiki!
 
+Please go through the provided solution here [Dockerfile](https://github.com/ChanikyaMerugu/mysidewalk-project/Dockerfile)
+
 ### 1. Run the container and verify that the app works. Briefly describe the process and the output.
 
 ### Answer for the above question:
