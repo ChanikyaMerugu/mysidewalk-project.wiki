@@ -27,10 +27,11 @@ The output of the container is a "SMILEY".
 
 ### Things fixed:
     
-        1. Although Flask has a built-in web server, it's not suitable for production and needs to be put behind a real webserver able to communicate with Flask through WSGi protocol.
-        2. for this I used, gunicorn and made the Dockerfile accordingly.
+        1. Although Flask has a built-in web server, it's not suitable for production and needs to be put behind 
+           a real webserver able to communicate with Flask through WSGi protocol.
+        2. For this I used, gunicorn and made the Dockerfile accordingly.
         3. Also made the configuration enabled to view logs at debug level and capture the output.
-        4. adding a docker ignore file is one of the best practices
+        4. Adding a docker ignore file is one of the best practices
         5. I used the python-alpine image while building the image which reduces the image size by 10X times
 
 
