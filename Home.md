@@ -22,7 +22,7 @@ The output of the container is a "SMILEY".
 
 
 
-![](https://github.com/ChanikyaMerugu/mysidewalk-project/blob/main/outputOfContainer.png)
+![](https://github.com/ChanikyaMerugu/mysidewalk-project/blob/main/output.png)
 
        
 
